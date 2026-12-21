@@ -40,19 +40,6 @@
       ShowPathbar = true;
     };
 
-    dock = {
-      show-recents = false;
-      tilesize = 96;
-      persistent-apps = [
-        "/System/Applications/Apps.app"
-        "/System/Applications/System Settings.app"
-        "/Applications/Google Chrome.app"
-        "/Applications/WezTerm.app"
-        "/Applications/Slack.app"
-        "/Applications/Discord.app"
-        "/Applications/WebPomodoro.app"
-      ];
-    };
   };
 
   security.pam.services.sudo_local.touchIdAuth = true;
