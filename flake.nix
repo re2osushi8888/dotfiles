@@ -30,6 +30,7 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
+            backupFileExtension = "backup";
             extraSpecialArgs = { username = macUser; };
             users.${macUser}.imports = [
               ./nix/home/common.nix
